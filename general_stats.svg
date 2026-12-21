@@ -54,7 +54,7 @@
         stroke-dashoffset: 251.32741228718345;
       }
       to {
-        stroke-dashoffset: 5.772674413747517;
+        stroke-dashoffset: 5.784737334045103;
       }
     }
   
@@ -207,7 +207,7 @@
         x="150" 
         y="12.5" 
         data-testid="contribs"
-      >17</text>
+      >16</text>
     </g>
   </g>
     </svg> 
